@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nistula - AI Messaging Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="ph ph-buildings"></i>
+                <h2>Nistula</h2>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active"><i class="ph ph-chat-circle-dots"></i> Incoming Messages</a>
+                <a href="#" onclick="fetchStats()"><i class="ph ph-chart-bar"></i> Analytics</a>
+                <a href="#"><i class="ph ph-gear"></i> Settings</a>
+            </nav>
+
+            <div class="scenarios">
+                <h3>Test Scenarios</h3>
+                <button onclick="runScenario(0)"><i class="ph ph-play-circle"></i> 1. Availability + Pricing</button>
+                <button onclick="runScenario(1)"><i class="ph ph-play-circle"></i> 2. FAQ Check-in</button>
+                <button onclick="runScenario(2)"><i class="ph ph-play-circle"></i> 3. AC Complaint</button>
+                <button onclick="runScenario(3)"><i class="ph ph-play-circle"></i> 4. Refund Demand</button>
+                <button onclick="runScenario(4)"><i class="ph ph-play-circle"></i> 5. 3AM Critical (Hot Water)</button>
+                <button onclick="runScenario(5)"><i class="ph ph-play-circle"></i> 6. Special Request</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <h1>Guest Communications</h1>
+                <div class="header-status">
+                    <span class="status-indicator"></span> System Online
+                </div>
+            </header>
+
+            <div class="content-grid">
+                <!-- Inbox Column -->
+                <div class="inbox glass-panel">
+                    <h3>Current Ticket</h3>
+                    <div id="loading" class="loading-state hidden">
+                        <i class="ph ph-spinner-gap"></i> Processing via Claude...
+                    </div>
+                    <div id="ticketContent" class="ticket-content">
+                        <div class="empty-state">
+                            <i class="ph ph-paper-plane-tilt"></i>
+                            <p>Select a scenario to simulate an incoming webhook.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analysis Column -->
+                <div class="analysis glass-panel">
+                    <h3>AI Classification & Routing</h3>
+                    <div id="analysisContent" class="analysis-content">
+                        <div class="empty-state">
+                            <i class="ph ph-brain"></i>
+                            <p>AI processing details will appear here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Modal Overlay (Hidden by default) -->
+            <div id="statsModal" class="modal hidden">
+                <div class="modal-content glass-panel">
+                    <button class="close-btn" onclick="closeStats()"><i class="ph ph-x"></i></button>
+                    <h2>Session Statistics</h2>
+                    <div id="statsBody"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

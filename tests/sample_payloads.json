@@ -1,0 +1,65 @@
+[
+  {
+    "_scenario": "1 - Availability enquiry",
+    "source": "whatsapp",
+    "guest_name": "Rahul Sharma",
+    "message": "Is the villa available from April 20 to 24? What is the rate for 2 adults?",
+    "timestamp": "2026-05-05T10:30:00Z",
+    "booking_ref": "NIS-2024-0891",
+    "property_id": "villa-b1"
+  },
+  {
+    "_scenario": "2 - Pricing enquiry",
+    "source": "airbnb",
+    "guest_name": "Priya Mehta",
+    "message": "What is the per night rate for 5 adults? Are there any extra charges?",
+    "timestamp": "2026-05-06T08:00:00Z",
+    "booking_ref": null,
+    "property_id": "villa-b1"
+  },
+  {
+    "_scenario": "3 - Complaint",
+    "source": "direct",
+    "guest_name": "James Cooper",
+    "message": "The air conditioning in the master bedroom is not working. It is very hot and uncomfortable.",
+    "timestamp": "2026-05-07T14:22:00Z",
+    "booking_ref": "NIS-2024-1001",
+    "property_id": "villa-b1"
+  },
+  {
+    "_scenario": "4 - Special request",
+    "source": "booking_com",
+    "guest_name": "Ananya Das",
+    "message": "Can you arrange airport pickup from Goa airport on April 20? We land at 11am.",
+    "timestamp": "2026-05-08T11:00:00Z",
+    "booking_ref": "NIS-2024-0905",
+    "property_id": "villa-b1"
+  },
+  {
+    "_scenario": "5 - General enquiry",
+    "source": "instagram",
+    "guest_name": "Carlos Rivera",
+    "message": "Are pets allowed at the villa? We have a small dog.",
+    "timestamp": "2026-05-09T09:15:00Z",
+    "booking_ref": null,
+    "property_id": "villa-b1"
+  },
+  {
+    "_scenario": "6 - Refund demand (must escalate)",
+    "source": "direct",
+    "guest_name": "Neha Kapoor",
+    "message": "I want a full refund immediately. This is absolutely unacceptable.",
+    "timestamp": "2026-05-09T13:00:00Z",
+    "booking_ref": "NIS-2024-0877",
+    "property_id": "villa-b1"
+  },
+  {
+    "_scenario": "7 - Post-sales check-in info",
+    "source": "whatsapp",
+    "guest_name": "Sara Lee",
+    "message": "Hi! What is the WiFi password and what time can we check in?",
+    "timestamp": "2026-05-10T10:00:00Z",
+    "booking_ref": "NIS-2024-0950",
+    "property_id": "villa-b1"
+  }
+]
